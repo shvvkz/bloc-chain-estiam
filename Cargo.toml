@@ -1,0 +1,11 @@
+[package]
+name = "bloc_chain"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rsa = "=0.9.8"
+rand = "0.8"
+sha2 = { version = "0.10", features = ["oid"]}
+base64 = "0.21"
+hex = "*"
